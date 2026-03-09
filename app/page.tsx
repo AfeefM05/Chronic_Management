@@ -39,15 +39,15 @@ export default function LandingPage() {
     {
       icon: Clock,
       title: 'Real-time Support',
-      description: '24/7 access to health guidance whenever you need it.',
-      href: '/chat',
+      description: '24/7 access to health guidance and symptom logging whenever you need it.',
+      href: '/memory',
     },
   ];
 
   return (
     <div className="min-h-screen bg-background">
       <Header />
-      
+
       {/* Hero Section */}
       <section className="relative px-4 py-20 md:py-32 animate-fade-in">
         <div className="mx-auto max-w-4xl text-center">
@@ -55,11 +55,11 @@ export default function LandingPage() {
             <Heart className="h-4 w-4 text-primary" />
             <span className="text-sm font-medium text-primary">Your Health, Simplified</span>
           </div>
-          
+
           <h1 className="text-balance mb-6 text-4xl font-bold text-foreground md:text-6xl animate-slide-in-up">
             Manage Your Chronic Health with AI
           </h1>
-          
+
           <p className="text-balance mb-8 text-lg text-muted-foreground md:text-xl">
             Get personalized health guidance, track your medications, and manage your chronic conditions with HealthChat—your personal AI health assistant available 24/7.
           </p>
@@ -87,13 +87,13 @@ export default function LandingPage() {
           <h2 className="text-balance mb-12 text-center text-3xl font-bold text-foreground animate-slide-in-up">
             Comprehensive Health Management
           </h2>
-          
+
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 animate-slide-in-up">
             {features.map((feature) => {
               const Icon = feature.icon;
               return (
                 <Link
-                  key={feature.href}
+                  key={feature.title}
                   href={feature.href}
                   className="group rounded-lg border border-border bg-card p-6 transition-all hover:border-primary/50 hover:bg-primary/5"
                 >
